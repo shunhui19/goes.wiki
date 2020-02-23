@@ -1,17 +1,1 @@
-Goer 是一个通用的，简洁，灵活的Socket框架, 其设计思想主要是参考workerman。
-
-#### 特性
-* 支持TCP, UDP  
-    同时支持TCP，UDP两种传输层协议，只需要更改传输协议，业务代码无需改动。
-* 支持自定义应用层协议  
-    可根据实际情况定义符合业务的协议，应用层协议定义了一个接口，只需要实现这个接口即可。
-    目前已经内置协议有text文本协议，简单的http协议，后续会增加websocket协议。
-* 平滑重启  
-    当需要更新业务或发布新版本，旧的连接不会断开，直到客户端断开连接或超过设置超时重启时间;
-    执行重启命令，会创建一个子进程来接收新的连接，父进程不会接收新的连接，直到所有旧连接处理完，然后退出。
-* 定时器  
-    定时器采用时间轮算法实现，支持各种时间级别定时任务。
-* 多种运行模式  
-    支持调试(debug)模式，后台(daemon)模式，只需配置一个字段即可。
-* 协程模型简单  
-    采用经典的main-goroutine+child-goroutine来处理用户请求，后续会增加协程池来处理百万协程数量复用。
+Goer is a universal, concise and flexible Socket framework. Its design idea is mainly based on workerman
