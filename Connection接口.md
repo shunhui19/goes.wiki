@@ -1,1 +1,1 @@
-Connection接口
+Connection接口封装几个接口
